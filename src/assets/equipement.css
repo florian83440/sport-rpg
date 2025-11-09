@@ -1,0 +1,133 @@
+/* ================================================= */
+/* --- Equipement.vue (Forge/Inventaire) --- */
+/* ================================================= */
+
+/* --- Page ÉQUIPEMENT (Forge/Inventaire) --- */
+.equipment-section {
+    padding: 15px;
+}
+
+.equipment-slots-panel h4 {
+    color: var(--color-dark-text);
+    margin-bottom: 15px;
+    font-size: 1.2em;
+    border-bottom: 1px dashed var(--color-border);
+    padding-bottom: 5px;
+}
+
+.slot-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--color-card-bg);
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border-left: 5px solid var(--color-secondary-accent);
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: background-color 0.1s;
+}
+
+.slot-item:not(.empty):hover {
+    background-color: #ffffe0;
+}
+
+.slot-item.empty {
+    opacity: 0.7;
+    border-left: 5px solid var(--color-border);
+    cursor: default;
+}
+
+.slot-name {
+    font-weight: bold;
+    color: var(--color-primary-accent);
+    min-width: 80px;
+}
+
+.item-name {
+    flex-grow: 1;
+    margin: 0 10px;
+    font-size: 0.9em;
+}
+
+.empty-slot {
+    font-style: italic;
+    color: var(--color-dark-text);
+    opacity: 0.6;
+}
+
+.item-icon {
+    font-size: 1.2em;
+}
+
+.crafting-panel {
+    padding: 15px;
+    background-color: var(--color-light-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.resource-info {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    color: var(--color-dark-text);
+}
+
+.crafting-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.blueprint-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-card-bg);
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid var(--stat-str);
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.blueprint-details {
+    flex-grow: 1;
+}
+
+.blueprint-details h5 {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: var(--color-dark-text);
+}
+
+.craft-stat {
+    color: var(--color-primary-accent);
+    font-size: 0.9em;
+}
+
+.craft-effect {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: var(--color-secondary-accent);
+}
+
+.craft-button {
+    background-color: var(--stat-str);
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.3);
+    transition: background-color 0.2s;
+}
+
+.craft-button.disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.1);
+}

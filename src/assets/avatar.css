@@ -1,0 +1,137 @@
+/* ================================================= */
+/* --- Avatar.vue (Personnalisation) --- */
+/* ================================================= */
+
+/* --- Page AVATAR --- */
+.avatar-customization-section {
+    padding: 15px;
+}
+
+.avatar-display-area {
+    background-color: var(--color-dark-text);
+    border-radius: 12px;
+    border: 3px solid var(--color-primary-accent);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3), inset 0 0 10px rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    margin-bottom: 25px;
+    overflow: hidden;
+    position: relative;
+}
+
+.avatar-3d-placeholder {
+    color: #fff;
+    text-align: center;
+    font-style: italic;
+    font-size: 1.1em;
+    opacity: 0.7;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.avatar-icon {
+    font-size: 2.5em;
+    animation: pulse-glow 1.5s infinite alternate;
+}
+
+@keyframes pulse-glow {
+    from { text-shadow: 0 0 5px rgba(255, 255, 255, 0.5); }
+    to { text-shadow: 0 0 15px rgba(255, 255, 255, 0.8), 0 0 20px var(--color-secondary-accent); }
+}
+
+
+.customization-options-panel {
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.customization-options-panel h4 {
+    color: var(--color-dark-text);
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    border-bottom: 1px dashed var(--color-border);
+    padding-bottom: 10px;
+}
+
+.option-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 0.95em;
+    color: var(--color-dark-text);
+}
+
+.option-group label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.option-group select,
+.option-group input[type="color"] {
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    background-color: var(--color-light-bg);
+    color: var(--color-dark-text);
+    cursor: pointer;
+    flex-grow: 1;
+    max-width: 150px;
+}
+
+.option-group input[type="color"] {
+    height: 38px;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border: none;
+    border: 1px solid var(--color-border);
+    padding: 2px;
+}
+.option-group input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+.option-group input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: 3px;
+}
+.option-group input[type="color"]::-moz-color-swatch-wrapper {
+    padding: 0;
+}
+.option-group input[type="color"]::-moz-color-swatch {
+    border: none;
+    border-radius: 3px;
+}
+
+
+.save-button {
+    width: 100%;
+    background-color: var(--color-secondary-accent);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.4);
+    transition: background-color 0.2s, transform 0.1s, box-shadow 0.1s;
+}
+
+.save-button:hover {
+    filter: brightness(0.9);
+    transform: translateY(1px);
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.4);
+}
+
+.save-button:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}

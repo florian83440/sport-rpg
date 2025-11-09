@@ -1,0 +1,29 @@
+/* ================================================= */
+/* --- 1. VARIABLES ET RESET (Thème Clair : Moderne et Doux) --- */
+/* ================================================= */
+
+:root {
+    --color-dark-text: #343a40;
+    --color-card-bg: #ffffff;
+    --color-border: #dee2e6;
+    --color-shadow-light: rgba(0, 0, 0, 0.1);
+    --color-success: #28a745;
+    --color-incomplete: #dc3545;
+    /* Couleurs de Base (Tons neutres et chauds) */
+    --color-light-bg: #f9f9f9; /* Fond principal : Blanc cassé très clair (plus moderne que le parchemin pur) */
+
+    --color-shadow-dark: rgba(0, 0, 0, 0.15); /* Ombre plus forte pour l'élévation */
+    --color-danger: #e74c3c;  /* Rouge Danger */
+
+
+    /* Couleurs d'Accentuation et Thème */
+    --color-primary-accent: #e67e22; /* Orange Citrouille (Action/Focus) - Moderne et chaleureux */
+    --color-secondary-accent: #3498db; /* Bleu Électrique (Info/XP/Mana) */
+
+    /* Stats : Couleurs douces et professionnelles */
+    --stat-str: #a54a43; /* Bordeaux Sourd pour la Force */
+    --stat-end: #4a8b66; /* Vert Fougère pour l'Endurance */
+    --stat-agi: #d3a847; /* Jaune Moutarde Doux pour l'Agilité */
+    --stat-wil: #8e729b; /* Mauve Poudré pour la Volonté */
+    --stat-prc: #5e95c7; /* Bleu Ciel Doux pour la Précision */
+}

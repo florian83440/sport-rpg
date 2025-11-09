@@ -1,0 +1,130 @@
+/* ================================================= */
+/* --- 2. GLOBAL & MISE EN PAGE (GAME CONTAINER, TOP BAR, MENU FIXE) --- */
+/* ================================================= */
+
+/* --- CONTENEUR PRINCIPAL (Livre ou Dalle de Pierre Claire) --- */
+/* Hide scrollbar for Chrome, Safari and Opera */
+*::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+* {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+    box-sizing: border-box;
+}/* ================================================= */
+/* --- Fichier CSS global (Mise à jour pour un motif PNG) --- */
+/* ================================================= */
+
+body {
+    background: url("/public/assets/BG_Main.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Georgia', serif;
+    color: var(--color-dark-text);
+    line-height: 1.6;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+}
+
+game-container {
+    margin-bottom: 80px;
+}
+
+.icon{
+    width: 24px;
+    height: 24px;
+    margin: 2px 4px;
+    vertical-align: middle;
+}
+
+.challenges-section, .village-section, .combat-section, .quests-section, .skill-tree-section, .avatar-customization-section, .equipment-section, .boutique-section {
+    padding: 0 15px;
+    margin-bottom: 100px;
+}
+
+.mt-15 { margin-top: 15px; }
+
+/* Styles pour les sections et titres (Suggestion d'ajout pour le look moderne) */
+h3 {
+    background-color: #3f3f3f;
+    box-shadow: 0 2px 4px var(--color-shadow-light);
+    border: 1px solid var(--color-border);
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+button.btn-main {
+    background: url("/public/assets/Button_Main.png");
+
+    background-size: 100% 100%;
+
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+
+button:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+
+/* Application des couleurs de fond dynamiques pour les titres, etc. */
+.stat-str-bg { background-color: var(--stat-str); color: #fff; }
+.stat-end-bg { background-color: var(--stat-end); color: #fff; }
+.stat-agi-bg { background-color: var(--stat-agi); color: #fff; }
+.stat-wil-bg { background-color: var(--stat-wil); color: #fff; }
+.stat-prc-bg { background-color: var(--stat-prc); color: #fff; }
+
+/* Alertes (Si elles existent) - Doit être global */
+.inactivity-alert {
+    background-color: var(--stat-str);
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-size: 0.9em;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px var(--stat-str);
+}
+
+/* Styles pour les boutons réutilisables */
+.disabled, .locked {
+    background-color: var(--color-border) !important;
+    cursor: not-allowed !important;
+    opacity: 0.7 !important;
+    box-shadow: 0 3px 0 rgba(0, 0, 0, 0.1) !important;
+    transform: none !important;
+}
+
+.card {
+    background-color: var(--color-card-bg);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--color-border);
+    margin-bottom: 10px;
+}

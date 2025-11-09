@@ -1,0 +1,139 @@
+/* Messages d'état et Affichage de Ressource */
+.loading-message, .error-message, .resource-display, .validation-toast {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 1px 3px var(--color-shadow-light);
+}
+
+.loading-message {
+    background-color: #e6f7ff;
+    color: #0056b3;
+}
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Affichage de l'Or */
+.resource-display {
+    background-color: var(--color-card-bg);
+    color: var(--color-dark-text);
+    border: 1px solid var(--color-border);
+}
+
+/* Liste de Bâtiments */
+.building-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.is-locked {
+    opacity: 0.5;
+    border-left: 6px solid var(--color-danger);
+}
+
+.is-max-level {
+    border-left: 6px solid var(--color-secondary-accent);
+    background-color: #e8f5e9;
+}
+
+.building-icon {
+    font-size: 3em;
+    margin-right: 15px;
+}
+
+.building-details {
+    flex-grow: 1;
+    margin-right: 20px;
+}
+
+.building-details h4 {
+    margin: 0 0 5px 0;
+    color: var(--color-dark-text);
+    font-size: 1.2em;
+}
+
+.building-details p {
+    margin: 0 0 5px 0;
+    font-size: 0.9em;
+    color: #6c757d;
+}
+
+.building-details .reward {
+    color: var(--color-secondary-accent);
+    font-weight: 700;
+}
+
+.lock-req {
+    color: var(--color-error);
+    font-size: 0.8em;
+    font-weight: normal;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Bouton d'amélioration */
+.upgrade-button {
+    padding: 10px 15px;
+    background-color: var(--color-primary-accent);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+    min-width: 150px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.upgrade-button:hover:not(:disabled) {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+.upgrade-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.upgrade-button.locked {
+    background-color: var(--color-error);
+}
+
+/* Toast Messages */
+.validation-toast {
+    position: fixed; /* Reste visible même en scrollant */
+    top: 20px;
+    right: 20px;
+    min-width: 250px;
+    z-index: 1000;
+    animation: fadeIn 0.3s, fadeOut 0.5s 4.5s; /* Fade in puis Fade out après 4.5s */
+}
+
+.validation-toast.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+.validation-toast.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}

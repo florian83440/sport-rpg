@@ -1,0 +1,102 @@
+/* ================================================= */
+/* --- Home.vue (DÉFIS) --- */
+/* ================================================= */
+
+/* Messages d'état */
+.loading-message, .error-message, .no-challenges {
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+.loading-message {
+    background-color: #e6f7ff;
+    color: #0056b3;
+}
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+.no-challenges {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* Styles de la barre de progression */
+.progress-container {
+    margin-bottom: 10px;
+    background-color: var(--color-card-bg);
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px var(--color-shadow-light);
+}
+
+.progress-text {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--color-dark-text);
+}
+
+.progress-bar-bg {
+    height: 15px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--color-secondary-accent);
+    transition: width 0.6s ease-in-out;
+    border-radius: 8px;
+}
+
+/* Liste et cartes des défis */
+.quest-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.quest-details h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+    color: var(--color-dark-text);
+}
+.quest-details p {
+    margin: 0;
+    font-size: 0.9em;
+    color: var(--color-dark-text);
+}
+.quest-rewards span{
+    color: var(--color-dark-text);
+    font-size: 0.9em;
+}
+.quest-details .quest-rewards {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.status-indicator {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.85em;
+}
+
+.status-todo {
+    background-color: #fce8a9; /* Jaune pâle */
+    color: #a07d00;
+}
+
+.disclaimer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: white;
+    font-style: italic;
+}
+
+/* Utilitaires */
+.mt-15 { margin-top: 15px; }

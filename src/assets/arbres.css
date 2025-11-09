@@ -1,0 +1,130 @@
+/* ================================================= */
+/* --- Arbres.vue (Arbres de Compétences) --- */
+/* ================================================= */
+
+/* --- Bloc SP Total (Retiré du composant Vue, mais conservé le style si réutilisé) --- */
+/* (Style appliqué ici pour le cas où vous le réintroduisez) */
+.sp-total {
+    background-color: var(--color-card-bg);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 2px solid var(--color-primary-accent); /* Accent fort */
+    color: var(--color-dark-text);
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+/* --- Cartes d'Arbre de Compétences --- */
+.skill-tree-card {
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    /* Ombre subtile pour le relief */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Description de l'arbre (contenu après le header) */
+.skill-tree-card p {
+    font-size: 0.9em;
+    padding: 12px 15px;
+    background-color: var(--color-light-bg);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-dark-text);
+    opacity: 0.8;
+}
+
+/* --- Éléments de Compétence Individuels (Skill Item) --- */
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    border-top: 1px dashed var(--color-border);
+    font-size: 1em;
+    transition: all 0.2s ease-in-out;
+}
+.skill-item span{
+    color: var(--color-dark-text);
+}
+.skill-item:first-of-type {
+    border-top: none;
+}
+.skill-effect {
+    opacity: 0.7;
+    font-style: italic;
+}
+.skill-cost {
+    font-weight: 700;
+}
+
+
+/* --- États Spécifiques des Compétences --- */
+
+/* Appris */
+.learned {
+    background-color: var(--color-light-bg); /* Fond légèrement plus clair */
+    border-left: 5px solid var(--color-secondary-accent); /* Marge verte épaisse */
+    color: var(--color-secondary-accent); /* Texte plus vert */
+}
+.learned .skill-cost {
+    color: var(--color-secondary-accent);
+}
+
+/* Déblocable (Prêt à acheter) */
+.unlockable {
+    background-color: var(--color-card-bg); /* Fond sombre */
+    cursor: pointer;
+    border-left: 5px solid #3498db; /* Marge bleue pour l'attention */
+}
+.unlockable:hover {
+    background-color: #383838; /* Assombrir légèrement au survol */
+    transform: translateY(-1px); /* Effet 3D subtil */
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Verrouillé */
+/* J'ai fusionné locked-sp et locked-tier pour une classe '.locked' générale pour simplifier */
+/* Adaptez votre JS pour appliquer la classe 'locked' aux deux états non-achetables */
+.locked-sp, .locked-tier {
+    opacity: 0.4;
+    background-color: var(--color-light-bg);
+    cursor: not-allowed;
+    border-left: 5px solid var(--color-border); /* Marge grise */
+}
+.locked-sp .skill-cost, .locked-tier .skill-cost {
+    color: var(--color-border);
+}
+
+
+/* --- STYLES COLLAPSIBLE / HEADER --- */
+.collapsible-header {
+    margin: 0;
+    cursor: pointer;
+    align-items: center;
+    padding: 15px;
+    color: white; /* Le texte des headers est toujours blanc */
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: filter 0.1s;
+}
+.collapsible-header:hover {
+    filter: brightness(1.2); /* S'illumine légèrement */
+}
+.pool-count {
+    font-weight: normal;
+    font-size: 0.9em;
+    margin-left: 15px;
+}
+.toggle-icon {
+    font-size: 1.2em;
+    margin-left: 10px;
+}
+.skill-list-content {
+    background-color: var(--color-card-bg);
+    padding: 0;
+}
+.skill-list-content p {
+    margin: 0;
+    color: var(--color-dark-text);
+}

@@ -1,0 +1,101 @@
+/* --- NAVIGATION PRINCIPALE (Menu Bas : Tranche de Livre + Tiroir) --- */
+.main-menu-container {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index: 100;
+}
+
+.fixed-menu-bar {
+    background-color: var(--color-card-bg);
+    border-top: 3px double var(--color-border);
+    display: flex;
+    justify-content: space-around;
+    padding: 5px 0;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.fixed-menu-bar .menu-button {
+    background: none;
+    border: none;
+    color: var(--color-dark-text);
+    padding: 12px 5px;
+    flex-grow: 1;
+    font-size: 0.8em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+    transition: color 0.2s, background-color 0.2s;
+    text-transform: uppercase;
+    font-weight: bold;
+    width: 25%;
+    max-width: 105px;
+    margin: 0 2px;
+}
+
+.fixed-menu-bar .menu-button:hover {
+    color: var(--color-primary-accent);
+}
+
+.fixed-menu-bar .menu-button.active {
+    color: var(--color-secondary-accent);
+    border-top: 3px solid var(--color-secondary-accent);
+    box-shadow: inset 0 0 10px rgba(0, 100, 0, 0.2);
+    text-shadow: 1px 1px 1px #fff;
+}
+
+/* La Liste Déroulante (Tiroir) */
+.menu-dropdown {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #3f3f3f;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease-in-out, opacity 0.3s;
+    z-index: 99;
+}
+
+.menu-dropdown.open {
+    max-height: 500px;
+    opacity: 1;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.menu-dropdown .menu-button {
+    width: 100%;
+    max-width: none;
+    text-align: left;
+    padding: 15px 20px;
+    margin: 0;
+    background-color: #555;
+    color: white;
+    text-transform: none;
+    font-weight: normal;
+    font-size: 1em;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.menu-dropdown .menu-button:hover {
+    background-color: #666;
+    color: var(--color-primary-accent);
+}
+
+.menu-dropdown .menu-button.active {
+    background-color: var(--color-secondary-accent);
+    font-weight: bold;
+    text-shadow: none;
+    border-top: none;
+}
